@@ -11,3 +11,14 @@ updates:
     commit-message:
       prefix: "TECH "
 
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      thirdparties:
+        patterns:
+          - "*"
+    commit-message:
+      prefix: "TECH "
+
